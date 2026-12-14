@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IEEE ISIT 2027 Workshop — Coding for New Applications</title>
+  <meta name="description" content="2nd Workshop on Coding for New Applications at IEEE ISIT 2027, June 27, 2027, Sorrento, Italy.">
+  <meta name="theme-color" content="#10243a">
+  <style>
+    :root{--navy:#10243a;--navy2:#183a52;--teal:#2b9b98;--gold:#e8b66a;--ink:#172638;--muted:#617184;--line:#dce4eb;--page:#f3f6f8;--soft:#edf3f5;--shadow:0 12px 32px rgba(16,36,58,.08);--radius:18px;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;color:var(--ink);background:var(--page);font-family:Inter,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(var(--max),calc(100% - 40px));margin:0 auto}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;flex-direction:column;line-height:1.2}.brand strong{color:var(--navy);font-size:15px;letter-spacing:.02em}.brand span{color:var(--muted);font-size:12px;margin-top:4px}.nav-links{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:5px}.nav-links a{color:#536477;font-size:13px;font-weight:650;padding:8px 10px;border-radius:999px}.nav-links a:hover{color:var(--navy);background:var(--soft);text-decoration:none}
+    .hero{position:relative;overflow:hidden;color:#fff;padding:68px 0 54px;background:radial-gradient(ellipse at 82% 12%,rgba(72,177,174,.32),transparent 34%),radial-gradient(ellipse at 10% 100%,rgba(232,182,106,.18),transparent 36%),linear-gradient(118deg,#10243a 0%,#183a52 58%,#1d5963 100%)}.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.12);border-radius:50%;pointer-events:none}.hero:before{width:520px;height:520px;right:-170px;top:-300px}.hero:after{width:390px;height:390px;right:-95px;top:-235px}.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,.75fr);gap:34px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#dceced;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:18px}.eyebrow:before{content:"";width:24px;height:2px;background:var(--gold)}h1{max-width:760px;margin:0;color:#fff;font-family:Georgia,"Times New Roman",serif;font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.025em}.hero-subtitle{margin:18px 0 0;color:rgba(255,255,255,.82);font-size:clamp(16px,2vw,19px);font-weight:550}.hero-description{max-width:690px;margin:18px 0 0;color:rgba(255,255,255,.78);font-size:15px;line-height:1.75}.hero-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:27px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 17px;border:1px solid rgba(255,255,255,.28);border-radius:10px;color:#fff;font-size:13px;font-weight:800;transition:transform .18s ease,background .18s ease}.button:hover{transform:translateY(-2px);text-decoration:none}.button.primary{color:var(--navy);background:#fff;border-color:#fff}.button.secondary{background:rgba(255,255,255,.08)}.button.disabled{color:rgba(255,255,255,.62);background:rgba(255,255,255,.04);border-style:dashed;cursor:not-allowed}
+    .event-card{padding:25px;border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);background:rgba(7,24,39,.28);box-shadow:0 18px 40px rgba(0,0,0,.12);backdrop-filter:blur(8px)}.event-card .label{color:#b9d7d8;font-size:11px;font-weight:850;letter-spacing:.14em;text-transform:uppercase}.event-card .date{margin-top:8px;color:#fff;font-family:Georgia,"Times New Roman",serif;font-size:29px;line-height:1.15}.event-card .place{margin-top:7px;color:rgba(255,255,255,.8);font-size:15px}.event-divider{height:1px;background:rgba(255,255,255,.18);margin:20px 0}.event-meta{display:grid;gap:12px}.event-meta div{display:flex;justify-content:space-between;gap:12px;font-size:13px}.event-meta span:first-child{color:rgba(255,255,255,.62)}.event-meta span:last-child{color:#fff;font-weight:750;text-align:right}
+    .announcement{background:#fff;border-bottom:1px solid var(--line)}.announcement-inner{min-height:58px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 24px;padding:10px 0}.announcement-item{color:var(--muted);font-size:13px}.announcement-item strong{color:var(--navy)}.announcement-item a{color:#187b83;font-weight:750}
+    main{padding-bottom:44px}.section{padding:38px 0 0}.section-heading{margin-bottom:18px}.section-kicker{color:#218783;font-size:11px;font-weight:850;letter-spacing:.14em;text-transform:uppercase;margin-bottom:5px}h2{margin:0;color:var(--navy);font-family:Georgia,"Times New Roman",serif;font-size:29px;line-height:1.2}h3{margin:0 0 8px;color:var(--navy);font-size:16px}.section-intro{max-width:800px;margin:10px 0 0;color:var(--muted);font-size:14px}.card{border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}.pad{padding:26px}.scope-text{color:#435467;font-size:15px;line-height:1.82;margin:0}.grid-two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .topic-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;padding:0;list-style:none}.topic-list li{position:relative;min-height:84px;padding:15px 16px 15px 43px;border:1px solid var(--line);border-radius:12px;background:#fff;color:#536477;font-size:13px;line-height:1.55}.topic-list li:before{content:"";position:absolute;left:17px;top:19px;width:10px;height:10px;border-radius:3px;background:var(--teal);transform:rotate(45deg)}.topic-list strong{color:var(--navy)}
+    .date-table,.program-table{width:100%;border-collapse:collapse;font-size:14px}.date-table td,.program-table td{padding:12px 10px;border-top:1px solid var(--line);vertical-align:top}.date-table tr:first-child td,.program-table tr:first-child td{border-top:0}.date-table td:first-child{width:58%;color:var(--navy);font-weight:750}.date-table td:last-child{color:var(--muted);text-align:right}.date-table .confirmed{color:#187b73;font-weight:800}.format-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.format-item{padding:17px;border:1px solid var(--line);border-radius:12px;background:#f8fafb}.format-item .number{color:#218783;font-family:Georgia,"Times New Roman",serif;font-size:28px;font-weight:700;line-height:1.1}.format-item p{margin:7px 0 0;color:var(--muted);font-size:12px;line-height:1.5}.publication-note{margin:17px 0 0;color:var(--muted);font-size:13px;line-height:1.7}
+    .talk-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.talk-card{padding:20px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#fff,#f7fafb)}.talk-card .talk-label{color:#218783;font-size:11px;font-weight:850;letter-spacing:.12em;text-transform:uppercase}.talk-card h3{margin-top:9px;font-family:Georgia,"Times New Roman",serif;font-size:20px}.talk-card p{margin:0;color:var(--muted);font-size:13px}.program-table td:first-child{width:150px;white-space:nowrap;color:var(--navy);font-weight:800}.program-table td:last-child{color:#536477}.program-table tr.break-row td{color:#7a8998;font-style:italic}.program-note{margin:0 0 13px;color:var(--muted);font-size:12px}
+    .committee-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.committee-block{padding:19px;border:1px solid var(--line);border-radius:13px;background:#fff}.committee-block h3{padding-bottom:11px;margin-bottom:12px;border-bottom:1px solid var(--line);font-size:14px}.person{margin:0 0 13px}.person:last-child{margin-bottom:0}.person strong{display:block;color:var(--navy);font-size:13px}.person span{display:block;margin-top:2px;color:var(--muted);font-size:12px;line-height:1.45}
+    .submission-card{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:26px;color:#fff;background:linear-gradient(115deg,#17354c,#1b6869);border-radius:var(--radius);box-shadow:var(--shadow)}.submission-card h2{color:#fff}.submission-card p{max-width:730px;margin:9px 0 0;color:rgba(255,255,255,.78);font-size:14px}.submission-card .button{flex-shrink:0}.contact-row{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:14px}.contact-row a{color:#bce9e3;font-weight:750;font-size:14px}
+    footer{padding:25px 0 35px;border-top:1px solid var(--line);background:#fff;color:var(--muted);font-size:12px}.footer-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 20px}.footer-inner strong{color:var(--navy)}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.event-card{max-width:520px}.committee-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:700px){.nav{align-items:flex-start;flex-direction:column;padding:14px 0;gap:10px}.nav-links{justify-content:flex-start}.nav-links a{padding:6px 8px}.hero{padding:48px 0 38px}.grid-two,.topic-list,.talk-grid,.committee-grid{grid-template-columns:1fr}.format-grid{grid-template-columns:1fr}.pad{padding:20px}.submission-card{align-items:flex-start;flex-direction:column}.date-table td{padding:10px 4px;font-size:13px}.program-table td{padding:10px 4px;font-size:12px}.program-table td:first-child{width:112px;white-space:normal}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Workshop home"><strong>IEEE ISIT 2027 WORKSHOP</strong><span>Coding for New Applications · Sorrento, Italy</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home">CFP</a><a href="#dates">Dates</a><a href="#scope">Scope</a><a href="#topics">Topics</a><a href="#format">Format</a><a href="#talks">Keynotes</a><a href="#program">Program</a><a href="#committee">Committee</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Call for Papers · IEEE ISIT 2027</div>
+        <h1>2nd Workshop on Coding for New Applications</h1>
+        <p class="hero-subtitle">June 27, 2027 <span aria-hidden="true">·</span> Sorrento, Italy</p>
+        <p class="hero-description">Future communication and information-processing systems face diverse operating conditions and stringent reliability, latency, energy, and complexity constraints. This workshop will bring together researchers to discuss new coding questions across advanced transmission systems, challenging communication environments, emerging system objectives, and data-centric information processing.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="CFP_ISIT2027.pdf" target="_blank" rel="noopener">View / Download CFP (PDF)</a>
+          <span class="button disabled" aria-disabled="true">Paper submission link coming soon</span>
+          <a class="button secondary" href="https://2027.ieee-isit.org/" target="_blank" rel="noopener">ISIT 2027 Website</a>
+        </div>
+      </div>
+      <aside class="event-card" aria-label="Workshop details">
+        <div class="label">Workshop at a glance</div><div class="date">June 27, 2027</div><div class="place">Sorrento, Italy</div><div class="event-divider"></div>
+        <div class="event-meta"><div><span>Conference</span><span>IEEE ISIT 2027</span></div><div><span>Duration</span><span>Full day</span></div><div><span>Format</span><span>In person</span></div><div><span>Keynote speeches</span><span>2 · TBA</span></div></div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="announcement"><div class="wrap announcement-inner"><div class="announcement-item"><strong>Workshop date:</strong> June 27, 2027</div><div class="announcement-item"><strong>Submission:</strong> Details and EDAS link to be announced</div><div class="announcement-item"><strong>Conference:</strong> <a href="https://2027.ieee-isit.org/" target="_blank" rel="noopener">IEEE ISIT 2027</a></div></div></div>
+
+  <main>
+    <section class="section" id="dates"><div class="wrap grid-two">
+      <div><div class="section-heading"><div class="section-kicker">Plan ahead</div><h2>Important Dates</h2></div><div class="card pad"><table class="date-table" aria-label="Important dates">
+        <tr><td>Paper submission deadline</td><td>To be announced</td></tr><tr><td>Acceptance notification</td><td>To be announced</td></tr><tr><td>Final manuscript deadline</td><td>To be announced</td></tr><tr><td>Workshop date</td><td class="confirmed">June 27, 2027</td></tr>
+      </table></div></div>
+      <div><div class="section-heading"><div class="section-kicker">Submission information</div><h2>Paper Submission</h2></div><div class="card pad"><p class="scope-text" style="font-size:14px;">Authors are invited to submit original contributions relevant to the workshop topics. Submission instructions, the EDAS submission link, and detailed deadlines will be announced on the workshop website.</p><div style="margin-top:18px;"><span class="button disabled" style="color:#7a8998;border-color:#dce4eb;background:#f5f7f8;" aria-disabled="true">EDAS link: To be announced</span></div></div></div>
+    </div></section>
+
+    <section class="section" id="scope"><div class="wrap"><div class="section-heading"><div class="section-kicker">Workshop overview</div><h2>Scope</h2></div><div class="card pad"><p class="scope-text">Future communication and information-processing systems face diverse operating conditions and stringent reliability, latency, energy, and complexity constraints. This workshop will examine coding challenges across four connected directions: (i) coding for advanced transmission systems, including OTFS, FTN, ODDM, AFDM, NOMA, and RSMA, which call for joint code, waveform, and receiver design; (ii) coding under challenging communication environments, such as high mobility, blockage, interference, and massive connectivity, which require robust codes and efficient decoding; (iii) coding for emerging system objectives, including integrated sensing and communication (ISAC), task-oriented communication, and token or representation exchange among intelligent agents; and (iv) coding for data-centric information processing, including storage, caching, coded computing, and distributed learning. The workshop will connect these applications with fundamental and finite-blocklength limits, code constructions, practical decoding, and reliability–latency–energy–complexity tradeoffs.</p></div></div></section>
+
+    <section class="section" id="topics"><div class="wrap"><div class="section-heading"><div class="section-kicker">Call for contributions</div><h2>Topics of Interest</h2><p class="section-intro">We invite high-quality original contributions on topics including, but not limited to:</p></div>
+      <ul class="topic-list">
+        <li><strong>Finite-blocklength coding limits:</strong> achievability, converse, and performance analysis for new applications</li>
+        <li><strong>Code constructions and coding strategies</strong> for emerging reliability and implementation requirements</li>
+        <li><strong>Low-complexity and near-ML decoding</strong> under latency, energy, and hardware constraints</li>
+        <li><strong>Joint coding, waveform, modulation, and receiver design</strong> for OTFS, FTN, ODDM, and AFDM</li>
+        <li><strong>Coding and joint detection</strong> for NOMA, RSMA, random access, and flexible-antenna systems</li>
+        <li><strong>Robust coding</strong> under mobility, blockage, interference, massive connectivity, and short-packet constraints</li>
+        <li><strong>Coding for ISAC and localization,</strong> including reliability–sensing tradeoffs</li>
+        <li><strong>Task- and token-aware coding</strong> for intelligent-agent communication and reliable inference</li>
+        <li><strong>Coded storage, caching, computing,</strong> and distributed or federated learning</li>
+      </ul>
+    </div></section>
+
+    <section class="section" id="format"><div class="wrap"><div class="section-heading"><div class="section-kicker">One-day, in-person event</div><h2>Workshop Format and Publication</h2></div><div class="card pad">
+      <p class="scope-text" style="font-size:14px;">This full-day, in-person workshop will feature four thematic technical sessions with 16 contributed presentations (15 minutes per paper, including Q&amp;A), two keynote speeches, and informal poster and open-problem exchanges.</p>
+      <div class="format-grid"><div class="format-item"><div class="number">4</div><p>Thematic technical sessions</p></div><div class="format-item"><div class="number">16</div><p>Contributed presentations · 15 minutes per paper, including Q&amp;A</p></div><div class="format-item"><div class="number">2</div><p>Keynote speeches</p></div></div>
+      <p class="publication-note">The organizers intend to offer authors the option to publish accepted workshop papers in IEEE Xplore, subject to conference publication requirements.</p>
+    </div></div></section>
+
+    <section class="section" id="talks"><div class="wrap"><div class="section-heading"><div class="section-kicker">Featured speakers</div><h2>Invited Talks</h2><p class="section-intro">The workshop will include two keynote speeches. Speaker names and talk titles will be announced.</p></div><div class="talk-grid">
+      <article class="talk-card"><div class="talk-label">Keynote Speech I</div><h3>Speaker to be announced</h3><p>Talk title to be announced.</p></article>
+      <article class="talk-card"><div class="talk-label">Keynote Speech II</div><h3>Speaker to be announced</h3><p>Talk title to be announced.</p></article>
+    </div></div></section>
+
+    <section class="section" id="program"><div class="wrap"><div class="section-heading"><div class="section-kicker">Proposed schedule</div><h2>Tentative Program</h2><p class="section-intro">The schedule below is tentative and may be updated.</p></div><div class="card pad"><table class="program-table" aria-label="Tentative workshop program">
+      <tr><td>09:30 – 09:40</td><td><strong>Welcome and Workshop Overview</strong></td></tr><tr><td>09:40 – 10:20</td><td>Keynote Speech I</td></tr><tr><td>10:20 – 11:20</td><td><strong>Session I:</strong> Coding for Advanced Transmission Systems (4 papers)</td></tr><tr class="break-row"><td>11:20 – 11:30</td><td>Coffee Break</td></tr><tr><td>11:30 – 12:30</td><td><strong>Session II:</strong> Coding under Challenging Communication Environments (4 papers)</td></tr><tr class="break-row"><td>12:30 – 14:00</td><td>Lunch, Posters, and Informal Discussions</td></tr><tr><td>14:00 – 14:40</td><td>Keynote Speech II</td></tr><tr><td>14:40 – 15:40</td><td><strong>Session III:</strong> Coding for Emerging System Objectives (4 papers)</td></tr><tr class="break-row"><td>15:40 – 15:50</td><td>Coffee Break</td></tr><tr><td>15:50 – 16:50</td><td><strong>Session IV:</strong> Coding for Data-Centric Information Processing (4 papers)</td></tr><tr><td>16:50 – 17:30</td><td>Open-Problem Exchange and Closing Remarks</td></tr>
+    </table></div></div></section>
+
+    <section class="section" id="committee"><div class="wrap"><div class="section-heading"><div class="section-kicker">People behind the workshop</div><h2>Organizing Committee</h2></div><div class="committee-grid">
+      <div class="committee-block"><h3>Workshop Co-Chairs</h3>
+        <div class="person"><strong>Xiao Ma</strong><span>Sun Yat-sen University, China</span></div><div class="person"><strong>Richard D. Wesel</strong><span>University of California, Los Angeles, USA</span></div><div class="person"><strong>Shuangyang Li</strong><span>Queen’s University Belfast, UK</span></div><div class="person"><strong>Qianfan Wang</strong><span>City University of Hong Kong, Hong Kong SAR, China</span></div>
+      </div>
+      <div class="committee-block"><h3>TPC Co-Chairs</h3>
+        <div class="person"><strong>Linqi Song</strong><span>City University of Hong Kong, Hong Kong SAR, China</span></div><div class="person"><strong>Huazi Zhang</strong><span>Huawei Technologies Co., Ltd., China</span></div><div class="person"><strong>Peihong Yuan</strong><span>Fudan University, China</span></div><div class="person"><strong>Junyuan Gao</strong><span>The Hong Kong Polytechnic University, Hong Kong SAR, China</span></div><div class="person"><strong>Yiwen Wang</strong><span>The Hong Kong University of Science and Technology, Hong Kong SAR, China</span></div>
+      </div>
+      <div class="committee-block"><h3>Steering Committee</h3>
+        <div class="person"><strong>Giuseppe Caire</strong><span>Technical University of Berlin, Germany</span></div><div class="person"><strong>Baoming Bai</strong><span>Xidian University, China</span></div><div class="person"><strong>Jinhong Yuan</strong><span>The University of New South Wales, Australia</span></div>
+      </div>
+    </div></div></section>
+
+    <section class="section" id="contact"><div class="wrap"><div class="submission-card"><div><div class="section-kicker" style="color:#a8d8d4;">Questions?</div><h2>Contact</h2><p>For questions about the workshop, please contact the workshop co-chairs.</p><div class="contact-row"><a href="mailto:maxiao@mail.sysu.edu.cn">maxiao@mail.sysu.edu.cn</a><a href="mailto:qwang742@cityu.edu.hk">qwang742@cityu.edu.hk</a></div></div><a class="button primary" href="https://2027.ieee-isit.org/" target="_blank" rel="noopener">IEEE ISIT 2027 Website</a></div></div></section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><div><strong>2nd Workshop on Coding for New Applications</strong> · IEEE ISIT 2027</div><div>Sorrento, Italy · June 27, 2027 · Last updated: December 14, 2026</div></div></footer>
+</body>
+</html>
